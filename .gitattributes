@@ -1,0 +1,6 @@
+# O repositório guarda as quebras de linha como LF (o Streamlit Cloud roda em Linux); o .bat sai com CRLF, que o cmd
+# do Windows exige.
+* text=auto
+*.bat text eol=crlf
+*.png binary
+*.jpg binary

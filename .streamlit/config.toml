@@ -1,0 +1,15 @@
+# Configuração do Portal das Lojas. Vale nesta máquina (por cima do .streamlit/config.toml da pasta do projeto, o do
+# app interno) e no Streamlit Community Cloud, onde esta pasta é a raiz do repositório.
+# O endereço e a porta não ficam aqui: nesta máquina eles vão na linha de comando (Abrir portal.bat e
+# .claude/launch.json: --server.address localhost --server.port 8502), para o portal com os dados reais atender só
+# aqui, não na rede. No Cloud, prender o portal em localhost impediria o acesso pelo link.
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0F766E"

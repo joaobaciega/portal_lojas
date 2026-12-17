@@ -1,0 +1,15 @@
+# banco do portal com os dados reais, as cópias e a lista do que falta preencher (têm nomes, CPFs e PIX de
+# pessoas reais: nunca vão para o controle de versão), e arquivos gerados ao rodar
+dados/
+__pycache__/
+.pytest_cache/
+
+# qualquer outro banco SQLite (por exemplo, um PORTAL_DB apontado para dentro desta pasta) e segredos do Streamlit
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+.streamlit/secrets.toml
+
+# ambiente Python, se um dia for criado aqui
+.venv/
